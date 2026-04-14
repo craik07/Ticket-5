@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Subscription Control</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <form>
+        <h1>User Access</h1>
+
+        <label>Payment Status</label>
+        <select id="isPaid">
+            <option value="false">Pending</option>
+            <option value="true">Paid</option>
+        </select>
+
+        <label>Subscription Plan</label>
+        <select id="plan">
+            <option value="none">None</option>
+            <option value="basic">Basic</option>
+            <option value="premium">Premium</option>
+        </select>
+
+        <button type="button" onclick="checkAccess()">Check Access</button>
+
+        <p id="result"></p>
+    </form>
+    <script src="js/logic.js"></script>
+</body>
+</html>
